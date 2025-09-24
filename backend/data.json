@@ -1,0 +1,122 @@
+[  poshan sireeeee
+  {
+    "order_id": "ORD-20240601-010",
+    "order_date": "2025-07-12",
+    "order_time": "10:50",
+    "meal_period": "Lunch",
+    "time_since_last_order": 0,
+    "day": "Thursday",
+    "item_id": ["CH-001"],
+    "order_quantity": { "CH-001": 0.5 },
+    "group_order": {
+      "is_group": false,
+      "members": null,
+      "combined_budget": null
+    },
+    "rating": 2.5,
+    "feedback": "Chowmein was tasteless with no spices and salt was very less",
+    "reorder": false,
+    "reordered_item_id": null,
+    "reorder_item_quantity": null,
+    "cost": 30,
+    "spicy_level": 0.5,
+    "prep_time": 10,
+    "time_spent": 15
+  },
+  {
+    "order_id": "ORD-20240601-010",
+    "order_date": "2025-07-13",
+    "order_time": "11:45",
+    "meal_period": "Lunch",
+    "time_since_last_order": 0,
+    "day": "Friday",
+    "item_id": ["SM-001"],
+    "order_quantity": { "SM-001": 2 },
+    "group_order": {
+      "is_group": false,
+      "members": null,
+      "combined_budget": null
+    },
+    "rating": 2,
+    "feedback": "samosa was too oliy and potato inside was not cooked properly",
+    "reorder": false,
+    "reordered_item_id": null,
+    "reorder_item_quantity": null,
+    "cost": 40,
+    "spicy_level": 3,
+    "prep_time": 5,
+    "time_spent": 21
+  },
+  {
+    "order_id": "ORD-20240601-010",
+    "order_date": "2025-07-14",
+    "order_time": "11:45",
+    "meal_period": "Lunch",
+    "time_since_last_order": 0,
+    "day": "Monday",
+    "item_id": ["CH-001", "SM-001"],
+    "order_quantity": { "CH-001": 0.5, "SM-001": 1 },
+    "group_order": {
+      "is_group": false,
+      "members": null,
+      "combined_budget": null
+    },
+    "rating": 4.0,
+    "feedback": "Chowmein was perfectly cooked and samosa was crispy",
+    "reorder": false,
+    "reordered_item_id": null,
+    "reorder_item_quantity": null,
+    "cost": 50,
+    "spicy_level": 3,
+    "prep_time": 10,
+    "time_spent": 19
+  },
+  {
+    "order_id": "ORD-20240601-010",
+    "order_date": "2025-07-15",
+    "order_time": "10:55",
+    "meal_period": "Lunch",
+    "time_since_last_order": 0,
+    "day": "Tuesday",
+    "item_id": ["CH-001", "SM-001"],
+    "order_quantity": { "CH-001": 0.5, "SM-001": 1 },
+    "group_order": {
+      "is_group": false,
+      "members": null,
+      "combined_budget": null
+    },
+    "rating": 4,
+    "feedback": "Samosa was cooked good and chowmein had good amount of spices",
+    "reorder": false,
+    "reordered_item_id": null,
+    "reorder_item_quantity": null,
+    "cost": 50,
+    "spicy_level": 3,
+    "prep_time": 11,
+    "time_spent": 23
+  },
+  {
+    "order_id": "ORD-20240601-010",
+    "order_date": "2025-07-16",
+    "order_time": "11:40",
+    "meal_period": "Lunch",
+    "time_since_last_order": 0,
+    "day": "wednesday",
+    "item_id": ["CH-001"],
+    "order_quantity": { "CH-001": 0.5 },
+    "group_order": {
+      "is_group": false,
+      "members": null,
+      "combined_budget": null
+    },
+    "rating": 3.0,
+    "feedback": "Chowmein was decent but could have been better",
+    "reorder": false,
+    "reordered_item_id": null,
+    "reorder_item_quantity": null,
+    "cost": 30,
+    "spicy_level": 3.5,
+    "prep_time": 10,
+    "time_spent": 29
+  }
+]
